@@ -379,7 +379,7 @@
     "meta": {
         "name": "TA-authentik_for_splunk",
         "restRoot": "TA_authentik_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "authentik Identity Audit Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
